@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Pugazhventhan Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* 🌈 Animated Background */
+body {
+    color: white;
+    background: linear-gradient(-45deg, #0f172a, #1e293b, #0ea5e9, #9333ea);
+    background-size: 400% 400%;
+    animation: bgMove 10s ease infinite;
+}
+
+@keyframes bgMove {
+    0% {background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+    100% {background-position: 0% 50%;}
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    padding: 30px;
+}
+
+/* 🔵 ROUND IMAGE + FLOAT ANIMATION */
+header img {
+    width: 140px;
+    border-radius: 50%;
+    border: 4px solid #38bdf8;
+    box-shadow: 0 0 25px #38bdf8;
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0% {transform: translateY(0);}
+    50% {transform: translateY(-10px);}
+    100% {transform: translateY(0);}
+}
+
+/* TYPING TEXT */
+.typing {
+    border-right: 2px solid white;
+    white-space: nowrap;
+    overflow: hidden;
+    width: 0;
+    animation: typing 4s steps(30) forwards, blink 0.7s infinite;
+}
+
+@keyframes typing {
+    from {width: 0;}
+    to {width: 260px;}
+}
+
+@keyframes blink {
+    50% {border-color: transparent;}
+}
+
+/* SECTION */
+section {
+    padding: 30px;
+}
+
+/* CARD */
+.card {
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(12px);
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+/* ABOUT FLEX */
+.about-container {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.about-image img {
+    width: 200px;
+    border-radius: 50%;
+    box-shadow: 0 0 20px #38bdf8;
+}
+
+.about-text {
+    flex: 1;
+}
+
+/* PROJECT GRID */
+.projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+}
+
+/* BUTTON */
+.btn {
+    padding: 10px 20px;
+    background: #38bdf8;
+    border-radius: 20px;
+    color: black;
+    text-decoration: none;
+}
+
+/* TITLES */
+h2 {
+    color: #38bdf8;
+}
+</style>
+
+
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #111;
+    padding: 15px 50px;
+}
+
+/* LOGO */
+.logo {
+    color: #00ffcc;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* MENU */
+.nav-links {
+    list-style: none;
+    display: flex;
+}
+
+.nav-links li {
+    margin-left: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+/* HOVER EFFECT */
+.nav-links a:hover {
+    color: #00ffcc;
+}
+
+/* MOBILE */
+@media(max-width: 768px) {
+    .nav-links {
+        display: none;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="navbar">
+    <div class="logo">Pugazh</div>
+
+    <ul class="nav-links">
+
+        <li><a href="#About me">About me </a></li>
+        
+        <li><a href="#Projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+         <li><a href="#Education">Education </a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</div>
+
+</body>
+
+
+
+
+
+</head>
+
+<body>
+   
+
+<header>
+    <img src="OIP.jpeg">
+    <h1>Pugazhventhan D</h1>
+    <center><p class="typing">Java  Developer</p></center>
+    <br>
+</header>
+
+<section id="About me">
+    <h2>About Me</h2>
+
+    <div class="about-container">
+
+        <div class="about-image">
+            <img src="WhatsApp Image 2026-03-21 at 3.41.58 PM.jpeg">
+        </div>
+
+        <div class="about-text">
+            <div class="card">
+                <p>
+                    Hi, I am <b>Pugazhventhan D</b>, a passionate developer.
+                    I build AI-based applications like Crop Recommendation and Market Prediction systems.
+                </p>
+
+                <p>
+                    My goal is to create useful applications for farmers and real-world users.
+                </p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+
+    <div class="projects">
+        <div class="card"> <center><strong style="color: #0f172a;">smart blint stick</strong></center>
+        <p>        A smart stick designed for visually impaired people to detect obstacles using ultrasonic sensors.
+        It provides alerts through sound and vibration to ensure safe navigation.
+         </p>    
+        </div>
+        <br>
+        <div class="card"style="border-color">🌾 Crop Recommendation System
+            <p>
+                "Developed a Machine Learning-based Crop Recommendation System that suggests optimal crops based on soil nutrients and environmental conditions."
+            </p>
+        </div>
+       
+
+    </div>
+</section>
+<section id="skills">
+    <h2>skills</h2>
+    <div class="card">
+        <p>
+            | java 
+            | SQL
+            | html
+            | css
+        </p>
+    </div>
+</section>
+<section id="Education">
+    <h2>Education</h2>
+
+    <div class="card education">
+
+        <div class="edu-item">
+            <h3>🎓 10th Standard</h3>
+            <p>Government Higher Secondary School, Palayanur</p>
+        </div>
+
+        <div class="edu-item">
+            <h3>🎓 12th Standard</h3>
+            <p>Shanmuga Industries Govt Higher Secondary School</p>
+            <p>Score: 70%</p>
+        </div>
+
+        <div class="edu-item">
+            <h3>🎓 College</h3>
+            <p>Bachelor Degree (adhi collage of engineering and technology)</p>
+            <p>Currently Pursuing 3 rd year ai&ds with 8.00 CGPA</p>
+        </div>
+
+    </div>
+</section>
+
+
+<section id="contact">
+    <h2>Contact</h2>
+
+    <div class="card contact-container">
+
+        <p>📧 Email: dpugazh311@gmail.com</p>
+        <p>📱 Phone: 9342577753</p>
+
+        <br>
+
+        <a href="mailto:dpugazh311@gmail.com" class="btn">Send Email</a>
+
+    </div>
+</section>
+
+
+</body>
+</html>
